@@ -6,15 +6,19 @@
 <title>Suamp</title>
 <style>
   body { margin: 0; background: #0b1020; color: #e8ecf5; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 640px; margin: 0 auto; padding: 64px 20px; }
+  nav { max-width: 640px; margin: 0 auto; padding: 18px 20px 0; display: flex; gap: 18px; font-size: 15px; }
+  main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
   h1 { font-size: 44px; margin: 0 0 8px; letter-spacing: -0.02em; }
-  p { color: #b8c0d6; }
-  ul { padding-left: 20px; color: #b8c0d6; }
+  p, li { color: #b8c0d6; }
+  ul { padding-left: 20px; }
   a { color: #8fb4ff; }
-  footer { margin-top: 48px; font-size: 14px; color: #7d86a0; }
+  .yt { display: inline-block; margin-top: 8px; padding: 10px 16px; border-radius: 8px; background: #ff0033; color: #fff; text-decoration: none; font-weight: 600; }
+  .note { margin-top: 28px; padding: 14px 16px; border: 1px solid #27304a; border-radius: 10px; font-size: 15px; }
+  footer { margin-top: 40px; font-size: 15px; }
 </style>
 </head>
 <body>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 <main>
   <h1>Suamp</h1>
   <p>Three short videos a day on YouTube:</p>
@@ -23,9 +27,17 @@
     <li>🏏 Cricket stats and quizzes from open data</li>
     <li>🌀 Oddly satisfying physics simulations</li>
   </ul>
-  <p>Watch on YouTube: <a href="https://www.youtube.com/@Suampshorts">youtube.com/@Suampshorts</a></p>
-  <p><strong>Suamp Uploader</strong> is Suamp's own tool for uploading these videos to the Suamp channel. It is not offered to anyone else.</p>
-  <footer><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a></footer>
+  <a class="yt" href="https://www.youtube.com/@Suampshorts">▶ Watch Suamp on YouTube</a>
+
+  <div class="note">
+    <strong>Suamp Uploader</strong> is Suamp's private tool for uploading these videos to the Suamp YouTube channel.
+    It uses <strong>YouTube API Services</strong> and is not offered to anyone else.
+    See the <a href="privacy.html">Privacy Policy</a>, the <a href="terms.html">Terms of Service</a>,
+    the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  </div>
+
+  <footer><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
 </main>
 </body>
 </html>
